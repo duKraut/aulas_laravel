@@ -15,7 +15,8 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             FlightsSeeder::class,
-            ContactsSeeder::class
+            ContactsSeeder::class,
+            ProductsSeeder::class
         ]);
     }
 }
