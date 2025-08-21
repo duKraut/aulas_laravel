@@ -11,4 +11,27 @@ class AlunoController extends Controller
         $alunos = Aluno::all();
         return view('alunos.index', compact('alunos'));
     }
+
+    public function create() {
+        return view('alunos.create');
+    }
+
+    public function store(Request $request) {
+        aluno::create($request->all());
+        return redirect()->route('alunos.index');
+    }
+
+    public function edit(Aluno $aluno) {
+        return view('alunos.edit', compact('aluno'));
+    }
+
+    function update(Request $request, Aluno $aluno) {
+        $aluno->update($request->all());
+        return redirect()->route('alunos.index');
+    }
+
+    public function destroy(Aluno $aluno) {
+        $aluno->delete();
+        return redirect()->route('alunos.index');
+    }
 }
