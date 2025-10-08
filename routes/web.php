@@ -13,7 +13,7 @@ Route::view('profile', 'profile')
     ->middleware(['auth'])
     ->name('profile');
 
-Route::middleware('auth')->group(function (){
+Route::middleware('auth')->group(function () {
     Route::resource('/alunos', AlunoController::class);
 });
 

@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 class AlunoController extends Controller
 {
     public function index() {
-        $alunos = Aluno::all();
+        $alunos = Aluno::paginate(10);
         return view('alunos.index', compact('alunos'));
     }
 
@@ -17,7 +17,7 @@ class AlunoController extends Controller
     }
 
     public function store(Request $request) {
-        aluno::create($request->all());
+        Aluno::create($request->all());
         return redirect()->route('alunos.index');
     }
 

@@ -14,10 +14,17 @@ class ContactsSeeder extends Seeder
     public function run(): void
     {
         DB::table('contacts')->insert([
-            'nome' => 'Eduardo Krautchuk',
-            'email' => 'edukrautchuk@gmail.com',
-            'telefone' => '(99) 99999-9999',
-            'data_nascimento' => '2004-05-14'
+            'nome' => 'João da Silva',
+            'email' => 'joao@exemplo.com',
+            'telefone' => '(00) 1234-5678',
+            'data_nascimento' => '1990-05-15',
+        ]);
+
+        DB::table('contacts')->insert([
+            'nome' => 'Maria Souza',
+            'email' => 'maria@exemplo.com',
+            'telefone' => '(00) 9874-5678',
+            'data_nascimento' => '1990-05-15',
         ]);
     }
 }

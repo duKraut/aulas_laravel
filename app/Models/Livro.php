@@ -6,6 +6,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class Livro extends Model
 {
-    protected $table = 'Livros';
+    protected $table = 'livros';
     protected $fillable = ['titulo', 'autor', 'isbn', 'editora', 'ano_publicacao'];
 }

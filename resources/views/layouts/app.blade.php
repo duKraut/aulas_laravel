@@ -27,9 +27,9 @@
                 </header>
             @endif
 
-
+            <!-- Page Content -->
             <main>
-               @yield('slot')
+                @yield('slot')
             </main>
         </div>
     </body>

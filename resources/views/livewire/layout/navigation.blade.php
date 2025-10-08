@@ -34,7 +34,7 @@ new class extends Component
                         {{ __('Dashboard') }}
                     </x-nav-link>
                     <x-nav-link :href="route('alunos.index')" :active="request()->routeIs('alunos.*')" wire:navigate>
-                        {{_('Alunos') }}
+                        {{ __('Alunos') }}
                     </x-nav-link>
                 </div>
             </div>
